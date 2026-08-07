@@ -609,6 +609,7 @@ section[id] { scroll-margin-top: 84px; }
 .hours-table td { font-variant-numeric: tabular-nums; color: var(--muted); text-align: right; }
 .hours-table tr.is-today { background: color-mix(in oklab, var(--mustard) 18%, transparent); }
 .hours-table tr.is-today td { color: var(--coffee); font-weight: 600; }
+.hours-table tr.is-closed td { color: var(--terracotta); font-style: italic; }
 
 /* ───────── Contact ───────── */
 .contact { background: var(--coffee); color: var(--cream); }

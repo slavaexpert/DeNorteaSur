@@ -153,6 +153,7 @@
       "day.fri": "Viernes",
       "day.sat": "Sábado",
       "day.sun": "Domingo",
+      "hours.closed": "Cerrado",
 
       "ct.eyebrow": "Contacto",
       "ct.title": "Reserva, pregunta o pásate sin avisar.",
@@ -359,6 +360,7 @@
       "day.fri": "Friday",
       "day.sat": "Saturday",
       "day.sun": "Sunday",
+      "hours.closed": "Closed",
 
       "ct.eyebrow": "Contact",
       "ct.title": "Book, ask, or just walk in.",
