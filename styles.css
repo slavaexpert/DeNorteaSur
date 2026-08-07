@@ -215,10 +215,18 @@ section[id] { scroll-margin-top: 84px; }
     repeating-linear-gradient(60deg, rgba(245,235,221,.04) 0 1px, transparent 1px 14px);
   mix-blend-mode: overlay;
 }
+/* Фото hero: положи файл в assets/hero.jpg — он ляжет поверх градиента.
+   Если файла нет, показывается градиент (запасной фон), ничего не ломается. */
+.hero-photo::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: url("assets/hero.jpg") center / cover no-repeat;
+}
 .hero-overlay {
   position: absolute; inset: 0;
   background:
-    linear-gradient(180deg, rgba(36,24,19,.55) 0%, rgba(36,24,19,.25) 35%, rgba(36,24,19,.78) 100%);
+    linear-gradient(90deg, rgba(36,24,19,.72) 0%, rgba(36,24,19,.42) 42%, rgba(36,24,19,.18) 70%),
+    linear-gradient(180deg, rgba(36,24,19,.45) 0%, rgba(36,24,19,.20) 35%, rgba(36,24,19,.82) 100%);
 }
 .placeholder-tag {
   position: absolute; top: 14px; right: 14px;
